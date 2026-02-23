@@ -1,0 +1,25 @@
+# Task 7: Basic Sales Summary using SQLite and Python
+
+## Objective
+Used SQL inside Python to calculate total quantity and revenue by product and visualized the result using a bar chart.
+
+## Tools Used
+- Python
+- SQLite
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+## Steps Performed
+1. Created SQLite database and sales table  
+2. Inserted sample sales data  
+3. Ran SQL query with GROUP BY  
+4. Loaded data into pandas  
+5. Created bar chart visualization  
+
+## Output
+- Sales summary table
+- Revenue bar chart
+
+## Author
+Krishita Banik
